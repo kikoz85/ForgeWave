@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">ForgeWave</h1>
-<p align="center"><b>Professional audio wave editor</b> · editor audio professionale per macOS, Windows e Linux</p>
+<p align="center"><b>Professional audio wave editor</b> · editor audio professionale per macOS, Windows, Linux e iPad</p>
 
 <p align="center">
   <a href="https://github.com/kikoz85/ForgeWave/releases/latest"><b>⬇︎ Scarica l'ultima versione / Download the latest version</b></a>
@@ -11,10 +11,11 @@
 
 <p align="center">
   <a href="https://github.com/kikoz85/ForgeWave/releases/latest"><img src="https://img.shields.io/github/v/release/kikoz85/ForgeWave?label=download&color=1EBCC3" alt="Download"></a>
+  <a href="https://apps.apple.com/app/id6845252199"><img src="https://img.shields.io/badge/App%20Store-iPad-0D96F6?logo=appstore&logoColor=white" alt="App Store"></a>
   <a href="https://apps.microsoft.com/detail/9NLSS11V0KJZ"><img src="https://img.shields.io/badge/Microsoft%20Store-x64%20%C2%B7%20ARM64-0078D4" alt="Microsoft Store"></a>
   <a href="https://snapcraft.io/forgewave"><img src="https://img.shields.io/badge/Snap%20Store-x64%20%C2%B7%20ARM64-82BEA0?logo=snapcraft&logoColor=white" alt="Snap Store"></a>
   <a href="https://github.com/sponsors/kikoz85"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?logo=githubsponsors&logoColor=white" alt="Sponsor ForgeWave on GitHub"></a>
-  <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-F7941D" alt="macOS · Windows · Linux">
+  <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20iPadOS-F7941D" alt="macOS · Windows · Linux · iPadOS">
 </p>
 
 <p align="center">
@@ -68,10 +69,14 @@ ForgeWave è un editor audio **non distruttivo**, con la stessa resa e le stesse
 
 ### Requisiti
 
-- **macOS 13** o successivo (Apple Silicon o Intel) · **Windows 10/11** a 64 bit, x64 o ARM · **Linux** x86_64 o ARM64 (aarch64) con glibc 2.39 o successiva (Ubuntu 24.04, Debian 13, Fedora 40 e più recenti; PipeWire o ALSA)
+- **macOS 13** o successivo (Apple Silicon o Intel) · **Windows 10/11** a 64 bit, x64 o ARM · **Linux** x86_64 o ARM64 (aarch64) con glibc 2.39 o successiva (Ubuntu 24.04, Debian 13, Fedora 40 e più recenti; PipeWire o ALSA) · **iPad** con iPadOS 18 o successivo
 - IA locale: 8 GB di RAM consigliati; su macOS serve un Mac con Apple Silicon (i modelli si scaricano a parte, solo se servono)
 
 ### Installazione
+
+**iPad: dall'App Store**, gratis. Supporta Apple Pencil, tastiera e schede audio USB; i file si aprono dall'app File.
+
+<a href="https://apps.apple.com/app/id6845252199"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/it-it" height="56" alt="Scarica su App Store"></a>
 
 **Windows (x64 e ARM): il modo più semplice è il Microsoft Store.** Si installa con un clic, senza avvisi di SmartScreen, e lo Store lo tiene aggiornato.
 
@@ -134,10 +139,14 @@ ForgeWave is a **non-destructive** audio editor with the same look and performan
 
 ### Requirements
 
-- **macOS 13** or later (Apple Silicon or Intel) · 64-bit **Windows 10/11**, x64 or ARM · x86_64 or ARM64 (aarch64) **Linux** with glibc 2.39 or later (Ubuntu 24.04, Debian 13, Fedora 40 and newer; PipeWire or ALSA)
+- **macOS 13** or later (Apple Silicon or Intel) · 64-bit **Windows 10/11**, x64 or ARM · x86_64 or ARM64 (aarch64) **Linux** with glibc 2.39 or later (Ubuntu 24.04, Debian 13, Fedora 40 and newer; PipeWire or ALSA) · **iPad** with iPadOS 18 or later
 - Local AI: 8 GB of RAM recommended; on macOS it needs a Mac with Apple Silicon (models are downloaded separately, only when needed)
 
 ### Installation
+
+**iPad: from the App Store**, free. Supports Apple Pencil, keyboard and USB audio interfaces; files open from the Files app.
+
+<a href="https://apps.apple.com/app/id6845252199"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="56" alt="Download on the App Store"></a>
 
 **Windows (x64 and ARM): the easiest way is the Microsoft Store.** One-click install, no SmartScreen warnings, and the Store keeps it up to date.
 
