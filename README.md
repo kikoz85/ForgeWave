@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/kikoz85/ForgeWave/releases/latest"><img src="https://img.shields.io/github/v/release/kikoz85/ForgeWave?label=download&color=1EBCC3" alt="Download"></a>
-  <a href="https://apps.apple.com/app/id6845252199"><img src="https://img.shields.io/badge/App%20Store-iPad-0D96F6?logo=appstore&logoColor=white" alt="App Store"></a>
+  <a href="https://apps.apple.com/app/id6845252199"><img src="https://img.shields.io/badge/App%20Store-Mac%20%C2%B7%20iPad-0D96F6?logo=appstore&logoColor=white" alt="App Store"></a>
   <a href="https://apps.microsoft.com/detail/9NLSS11V0KJZ"><img src="https://img.shields.io/badge/Microsoft%20Store-x64%20%C2%B7%20ARM64-0078D4" alt="Microsoft Store"></a>
   <a href="https://snapcraft.io/forgewave"><img src="https://img.shields.io/badge/Snap%20Store-x64%20%C2%B7%20ARM64-82BEA0?logo=snapcraft&logoColor=white" alt="Snap Store"></a>
   <a href="https://github.com/sponsors/kikoz85"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-db61a2?logo=githubsponsors&logoColor=white" alt="Sponsor ForgeWave on GitHub"></a>
@@ -82,9 +82,10 @@ ForgeWave è un editor audio **non distruttivo**, con la stessa resa e le stesse
 
 ### Installazione
 
-**iPad: dall'App Store**, gratis. Supporta Apple Pencil, tastiera e schede audio USB; i file si aprono dall'app File.
+**Mac e iPad: dall'App Store**, gratis, con un'unica app per entrambi; la tiene aggiornata l'App Store. Su iPad supporta Apple Pencil, tastiera e schede audio USB, e i file si aprono dall'app File. La versione del Mac App Store carica solo i plugin Audio Unit e non esporta in MP3: se ti servono CLAP, VST3 o MP3, usa il DMG qui sotto.
 
-<a href="https://apps.apple.com/app/id6845252199"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/it-it" height="56" alt="Scarica su App Store"></a>
+<a href="https://apps.apple.com/app/id6845252199?platform=mac"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-mac-app-store/black/it-it" height="56" alt="Scarica dal Mac App Store"></a>
+<a href="https://apps.apple.com/app/id6845252199?platform=ipad"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/it-it" height="56" alt="Scarica su App Store"></a>
 
 **Windows (x64 e ARM): il modo più semplice è il Microsoft Store.** Si installa con un clic, senza avvisi di SmartScreen, e lo Store lo tiene aggiornato.
 
@@ -107,7 +108,7 @@ In alternativa, scarica dalla pagina [Releases](https://github.com/kikoz85/Forge
 
 - **macOS**: l'app è firmata con un Developer ID Apple e notarizzata da Apple, quindi si apre subito senza avvisi.
 - **Windows**: se SmartScreen mostra "Windows ha protetto il PC", premi **Ulteriori informazioni › Esegui comunque** (con la versione del Microsoft Store non succede).
-- Gli aggiornamenti successivi arrivano dall'app (**Impostazioni › Generale › Aggiornamenti**; le versioni del Microsoft Store e dello Snap Store le aggiorna lo store): si installano solo se firmati con la chiave di ForgeWave e identici al file pubblicato. I file `SHA256SUMS*` e le loro firme `.sig` sono in ogni release. Chi ha installato il `.deb` si aggiorna installando il `.deb` nuovo.
+- Gli aggiornamenti successivi arrivano dall'app (**Impostazioni › Generale › Aggiornamenti**; le versioni dell'App Store, del Microsoft Store e dello Snap Store le aggiorna lo store): si installano solo se firmati con la chiave di ForgeWave e identici al file pubblicato. I file `SHA256SUMS*` e le loro firme `.sig` sono in ogni release. Chi ha installato il `.deb` si aggiorna installando il `.deb` nuovo.
 
 ### Licenza
 
@@ -153,9 +154,10 @@ ForgeWave is a **non-destructive** audio editor with the same look and performan
 
 ### Installation
 
-**iPad: from the App Store**, free. Supports Apple Pencil, keyboard and USB audio interfaces; files open from the Files app.
+**Mac and iPad: from the App Store**, free, one app for both, kept up to date by the App Store. On iPad it supports Apple Pencil, keyboard and USB audio interfaces, and files open from the Files app. The Mac App Store version loads Audio Unit plugins only and does not export MP3: if you need CLAP, VST3 or MP3, use the DMG below.
 
-<a href="https://apps.apple.com/app/id6845252199"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="56" alt="Download on the App Store"></a>
+<a href="https://apps.apple.com/app/id6845252199?platform=mac"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-mac-app-store/black/en-us" height="56" alt="Download on the Mac App Store"></a>
+<a href="https://apps.apple.com/app/id6845252199?platform=ipad"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" height="56" alt="Download on the App Store"></a>
 
 **Windows (x64 and ARM): the easiest way is the Microsoft Store.** One-click install, no SmartScreen warnings, and the Store keeps it up to date.
 
@@ -178,7 +180,7 @@ Otherwise, download the file for your system from the [Releases](https://github.
 
 - **macOS**: the app is signed with an Apple Developer ID and notarized by Apple, so it opens at once with no warnings.
 - **Windows**: if SmartScreen shows "Windows protected your PC", press **More info › Run anyway** (this does not happen with the Microsoft Store version).
-- Later updates come from the app (**Settings › General › Updates**; the Microsoft Store and Snap Store versions are updated by the store): they are installed only if signed with ForgeWave's key and identical to the published file. The `SHA256SUMS*` files and their `.sig` signatures are in every release. If you installed the `.deb`, update by installing the new `.deb`.
+- Later updates come from the app (**Settings › General › Updates**; the App Store, Microsoft Store and Snap Store versions are updated by the store): they are installed only if signed with ForgeWave's key and identical to the published file. The `SHA256SUMS*` files and their `.sig` signatures are in every release. If you installed the `.deb`, update by installing the new `.deb`.
 
 ### Licence
 
