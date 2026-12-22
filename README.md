@@ -120,7 +120,7 @@ ForgeWave è gratuito e sviluppato nel tempo libero. Se ti è utile, puoi sosten
 
 ### Privacy
 
-L'audio resta sul tuo computer: l'IA gira in locale e i modelli si scaricano una volta da Hugging Face. L'unico collegamento a internet, oltre ai download dei modelli che chiedi tu, è il controllo della versione su GitHub (disattivabile).
+L'audio resta sul tuo computer: l'IA gira in locale e i modelli si scaricano una volta da Hugging Face o dalle release di ForgeWave su GitHub. L'unico collegamento a internet, oltre ai download dei modelli che chiedi tu, è il controllo della versione su GitHub (disattivabile).
 
 ---
 
@@ -192,7 +192,7 @@ ForgeWave is free and built in spare time. If it helps you, you can support its 
 
 ### Privacy
 
-Your audio stays on your computer: the AI runs locally and the models are downloaded once from Hugging Face. The only other connection, besides the model downloads you ask for, is the version check on GitHub (can be turned off).
+Your audio stays on your computer: the AI runs locally and the models are downloaded once from Hugging Face or from ForgeWave's releases on GitHub. The only other connection, besides the model downloads you ask for, is the version check on GitHub (can be turned off).
 
 ---
 
